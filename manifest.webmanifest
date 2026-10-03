@@ -1,0 +1,10 @@
+{
+  "name":"Ethan Project Studio",
+  "short_name":"Project Studio",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#061022",
+  "theme_color":"#07142d",
+  "description":"Plan, build, manage, review and showcase practical digital projects.",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
